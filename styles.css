@@ -942,10 +942,6 @@ h3 {
   font-size: 0.76rem;
 }
 
-.education .section-heading {
-  margin-bottom: 0;
-}
-
 .contact {
   color: var(--surface);
   background: var(--accent-dark);
